@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Copa Química</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- P5.JS -->
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- CABEÇALHO -->
+        <header>
+
+            <div class="logo">
+                <span>⚽</span>
+                <div>
+                    <h1>COPA QUÍMICA</h1>
+                    <p>O desafio dos materiais do futebol</p>
+                </div>
+            </div>
+
+            <div class="placar">
+
+                <div>
+                    <small>PONTOS</small>
+                    <strong id="pontos">0</strong>
+                </div>
+
+                <div>
+                    <small>FASE</small>
+                    <strong id="fase">1/10</strong>
+                </div>
+
+                <div>
+                    <small>ACERTOS</small>
+                    <strong id="acertos">0</strong>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- ÁREA DO P5.JS -->
+        <div id="canvas-container"></div>
+
+        <!-- CONTEÚDO DO JOGO -->
+        <main>
+
+            <div id="tela-inicial">
+
+                <div class="trofeu">🏆</div>
+
+                <h2>Você está pronto?</h2>
+
+                <p>
+                    Teste seus conhecimentos sobre a química
+                    presente nos materiais utilizados no futebol.
+                </p>
+
+                <div class="materiais">
+
+                    <span>⚽ Bolas</span>
+                    <span>🥅 Redes</span>
+                    <span>👕 Uniformes</span>
+                    <span>🏆 Troféus</span>
+                    <span>🥇 Medalhas</span>
+
+                </div>
+
+                <button onclick="iniciarJogo()">
+                    COMEÇAR O DESAFIO ⚽
+                </button>
+
+            </div>
+
+            <div id="jogo" class="escondido">
+
+                <div class="categoria" id="categoria">
+                    ⚽ FUTEBOL
+                </div>
+
+                <h2 id="pergunta">
+                    Pergunta
+                </h2>
+
+                <div id="alternativas"></div>
+
+                <div id="feedback"></div>
+
+                <button
+                    id="proxima"
+                    class="escondido"
+                    onclick="proximaPergunta()">
+                    PRÓXIMA PERGUNTA →
+                </button>
+
+            </div>
+
+            <div id="resultado" class="escondido">
+
+                <div class="trofeu">🏆</div>
+
+                <h2>FIM DO DESAFIO!</h2>
+
+                <div class="resultado-box">
+
+                    <div>
+                        <span>PONTUAÇÃO</span>
+                        <strong id="pontuacao-final">0</strong>
+                    </div>
+
+                    <div>
+                        <span>ACERTOS</span>
+                        <strong id="acertos-final">0/10</strong>
+                    </div>
+
+                    <div>
+                        <span>APROVEITAMENTO</span>
+                        <strong id="porcentagem">0%</strong>
+                    </div>
+
+                </div>
+
+                <p id="mensagem-final"></p>
+
+                <button onclick="reiniciarJogo()">
+                    JOGAR NOVAMENTE 🔄
+                </button>
+
+            </div>
+
+        </main>
+
+        <footer>
+            <p>
+                🧪 Copa Química — Química aplicada ao futebol
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="sketch.js"></script>
+
+</body>
+
+</html>

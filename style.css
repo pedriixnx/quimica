@@ -1,0 +1,548 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(circle at top, #176b3c 0%, #062415 60%, #020d08 100%);
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    background: rgba(0, 0, 0, 0.35);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    border-radius: 18px;
+
+    padding: 18px 25px;
+
+    backdrop-filter: blur(10px);
+
+    margin-bottom: 15px;
+}
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+.logo > span {
+
+    font-size: 48px;
+
+}
+
+.logo h1 {
+
+    color: #ffd83d;
+
+    font-size: 30px;
+
+    letter-spacing: 2px;
+}
+
+.logo p {
+
+    color: #c8d9d0;
+
+    margin-top: 4px;
+
+    font-size: 14px;
+}
+
+/* =========================
+   PLACAR
+========================= */
+
+.placar {
+
+    display: flex;
+
+    gap: 25px;
+
+    text-align: center;
+}
+
+.placar div {
+
+    min-width: 70px;
+}
+
+.placar small {
+
+    display: block;
+
+    color: #a8c4b6;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+.placar strong {
+
+    display: block;
+
+    color: #ffd83d;
+
+    font-size: 24px;
+
+    margin-top: 3px;
+}
+
+/* =========================
+   CANVAS
+========================= */
+
+#canvas-container {
+
+    width: 100%;
+
+    overflow: hidden;
+
+    border-radius: 18px;
+
+    margin-bottom: 15px;
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.4);
+}
+
+canvas {
+
+    display: block !important;
+
+    width: 100% !important;
+
+    height: auto !important;
+}
+
+/* =========================
+   ÁREA PRINCIPAL
+========================= */
+
+main {
+
+    background: rgba(255,255,255,0.97);
+
+    color: #14231b;
+
+    border-radius: 18px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    box-shadow:
+        0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   TELA INICIAL
+========================= */
+
+.trofeu {
+
+    font-size: 75px;
+
+    margin-bottom: 10px;
+
+    filter: drop-shadow(0 5px 8px rgba(0,0,0,.3));
+}
+
+h2 {
+
+    font-size: 28px;
+
+    margin-bottom: 12px;
+}
+
+#tela-inicial p {
+
+    color: #52645b;
+
+    max-width: 650px;
+
+    margin: auto;
+
+    line-height: 1.6;
+
+    font-size: 17px;
+}
+
+.materiais {
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin: 25px 0;
+}
+
+.materiais span {
+
+    background: #e7f4ed;
+
+    color: #0c6840;
+
+    border: 1px solid #b7dfca;
+
+    border-radius: 30px;
+
+    padding: 10px 15px;
+
+    font-weight: bold;
+
+    font-size: 14px;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+
+button {
+
+    border: none;
+
+    background:
+        linear-gradient(135deg, #0d8d51, #056336);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    padding: 15px 25px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: .2s;
+
+    box-shadow:
+        0 5px 15px rgba(0,100,50,.25);
+}
+
+button:hover {
+
+    transform: translateY(-2px);
+
+    filter: brightness(1.1);
+}
+
+button:active {
+
+    transform: translateY(0);
+}
+
+/* =========================
+   JOGO
+========================= */
+
+.categoria {
+
+    display: inline-block;
+
+    background: #e2f3e9;
+
+    color: #08703f;
+
+    padding: 8px 15px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+#pergunta {
+
+    max-width: 850px;
+
+    margin: 0 auto 25px;
+
+    line-height: 1.35;
+
+    font-size: 25px;
+}
+
+/* =========================
+   ALTERNATIVAS
+========================= */
+
+#alternativas {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 15px;
+
+    max-width: 850px;
+
+    margin: auto;
+}
+
+.alternativa {
+
+    background: #f2f6f4;
+
+    color: #17251e;
+
+    border: 2px solid #d6e2dc;
+
+    border-radius: 12px;
+
+    padding: 18px;
+
+    text-align: left;
+
+    font-size: 15px;
+
+    transition: .2s;
+
+    box-shadow: none;
+}
+
+.alternativa:hover {
+
+    background: #e6f4ec;
+
+    border-color: #15965a;
+
+    transform: translateY(-2px);
+}
+
+.alternativa.correta {
+
+    background: #d7f6e2;
+
+    border-color: #159447;
+
+    color: #075c35;
+}
+
+.alternativa.errada {
+
+    background: #ffe0e0;
+
+    border-color: #c93030;
+
+    color: #7c1717;
+}
+
+.alternativa:disabled {
+
+    cursor: default;
+
+    transform: none;
+}
+
+/* =========================
+   FEEDBACK
+========================= */
+
+#feedback {
+
+    max-width: 850px;
+
+    margin: 20px auto;
+
+    padding: 18px;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    line-height: 1.5;
+
+    font-weight: 600;
+}
+
+.feedback-certo {
+
+    background: #dcf8e7;
+
+    color: #075b35;
+
+    border: 1px solid #9ee0b9;
+}
+
+.feedback-errado {
+
+    background: #ffe4e4;
+
+    color: #7a1717;
+
+    border: 1px solid #e9a5a5;
+}
+
+/* =========================
+   RESULTADO
+========================= */
+
+.resultado-box {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+
+    max-width: 700px;
+
+    margin: 25px auto;
+}
+
+.resultado-box div {
+
+    background: #eef5f1;
+
+    border-radius: 12px;
+
+    padding: 20px;
+}
+
+.resultado-box span {
+
+    display: block;
+
+    color: #64776e;
+
+    font-size: 11px;
+
+    font-weight: bold;
+}
+
+.resultado-box strong {
+
+    display: block;
+
+    color: #08703f;
+
+    font-size: 30px;
+
+    margin-top: 7px;
+}
+
+#mensagem-final {
+
+    font-size: 18px;
+
+    max-width: 700px;
+
+    margin: 20px auto;
+
+    line-height: 1.6;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+
+    text-align: center;
+
+    padding: 18px;
+
+    color: #a8c4b6;
+
+    font-size: 13px;
+}
+
+/* =========================
+   CLASSE ESCONDIDA
+========================= */
+
+.escondido {
+
+    display: none !important;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .placar {
+        width: 100%;
+        justify-content: center;
+    }
+
+    #alternativas {
+        grid-template-columns: 1fr;
+    }
+
+    .resultado-box {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 20px 15px;
+    }
+
+    #pergunta {
+        font-size: 20px;
+    }
+
+    .logo h1 {
+        font-size: 24px;
+    }
+}
